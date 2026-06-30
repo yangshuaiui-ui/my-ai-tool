@@ -4,7 +4,7 @@
 一键复制即可让微信自动抓图转存。境外图床被墙的问题就此了结。
 
 raw 直链格式：
-https://raw.githubusercontent.com/yangshuaiui-ui/gzh-img/main/<日期文件夹>/<图片名>
+https://raw.githubusercontent.com/yangshuaiui-ui/my-ai-tool/main/<日期文件夹>/<图片名>
 
 ## 2026-06-28-ai-six-pits（你天天用的那些 AI 正背着你烧硬盘烫电脑偷密钥）
 - 04-disk37tb.png  ← 图04 烧硬盘37TB（开头）
